@@ -1,0 +1,21 @@
+.vscode/
+
+# Local settings, secrets and generated output
+**/.env
+**/.env.*
+!**/.env.example
+**/appsettings.json
+**/certs/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.xlsx
+**/build/
+**/.dart_tool/
+**/.venv/
+**/__pycache__/
+**/supabase/.temp/

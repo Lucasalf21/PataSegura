@@ -1,0 +1,4 @@
+kagglehub
+pandas
+paho-mqtt
+openpyxl
